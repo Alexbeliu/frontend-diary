@@ -110,3 +110,28 @@ header h1 {
     margin: 0;
     font-size:  20px;
 }
+.cheat-intem {
+margin-bottom: 24px;
+}
+.demo {
+    display: flex;
+    gap: 10px;
+    background: #faf9f9;
+    padding: 10px;
+    margin: 8px 0;
+}
+.demo span {
+    background: #2a6f97;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+.flex-start {
+    justify-content: flex-start;
+}
+.flex-center {
+    justify-content: center;
+}
+.flex-between {
+    justify-content: space-between;
+}
