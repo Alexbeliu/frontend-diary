@@ -135,3 +135,18 @@ margin-bottom: 24px;
 .flex-between {
     justify-content: space-between;
 }
+.tall {
+    height: 80px;
+}
+.align-stretch {
+    align-items: stretch;
+}
+.align-center {
+    align-items: center;
+}
+.perfect-center {
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+}
+.big {padding: 24px 16px;}
