@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+         <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <title>Сайт ведения прогресса</title>
+    </head>
+    <body>
+        <!--Шапка сайта-->
+        <header>
+        <h1>Мой путь от чайника до фронтендера!</h1>
+        <p>Дневник учебы на фронтендера</p>
+        <nav>
+            <a href="index.html">Главная </a>
+            <a href="about.html">Обо мне</a>
+            <a href="cheatcheet.html">Шпаргалка</a>
+        </nav>
+        </header>
+        <main>
+            <section>
+                <!--Секция <<Прогресс>>-->
+       <h2>Прогресс</h2>
+        <ol>
+            <li>Неделя 1 - HTML</li>
+            <li>Неделя 2 - HTML</li>
+            <li>Неделя 3 - CSS</li>
+        </ol>
+
+            </section>
+            <section>
+                <!--Секция <<Итоги>>-->
+        <h2>Итоги</h2> 
+          <figure>
+        <img src="images/orig.jpg" alt="Примерно я" width="600">
+     <figcaption>Первый день учебы 12.12.2026</figcaption>
+     </figure>
+     <p>За сегодня за 50 минут прошел материал 5 дней</p>
+        <table>
+            <tr>
+            <th>Дата</th>
+            <th>Что прошел</th>
+            <th>Время</th>
+            </tr>
+            <tr>
+                <td>12.12.2026</td>
+                <td>Базовый HTML, дни 1-5</td>
+                <td>50 минут</td>
+            </tr>
+            <tr>
+                <td>13.12.2026</td>
+                <td>Страница "Обо мне", ревизия</td>
+                <td>30 минут</td>
+            </tr>
+            <tr>
+                <td>14.12.2026</td>
+                <td>CSS: палитра, типографика, формы, hover, шпаргалка, таблицы</td>
+                <td>180 минут</td>
+            </tr>
+        </table>
+          
+    <form>
+        <p>
+            <label for="date">Дата</label>
+            <input type="date" id="date" name="date">
+        </p>
+        <p>
+            <label for="text">Что прошел</label>
+            <input type="text" id="text" name="text">
+            </p>
+            <p>
+                <label for="week">Неделя</label>
+                <select id="week" name="week">
+                    <option>Неделя 1 - HTML</option>
+                    <option>Неделя 2 - HTML</option>
+                    <option>Неделя 3 - CSS</option>
+                </select>
+            </p>
+            <p>
+                <label for="note">Заметка к дню</label>
+                <textarea id="note" name="note" rows="4" cols="40"></textarea> 
+            </p>
+      <p>
+        <button type="submit">Добавить запись</button>
+        </p>
+    </form>
+     </section>
+    </main>
+        <footer>
+            <p> 2026, дневник фронтенд-новичка</p>
+        </footer>
+        </body>
+        </html>
+        
