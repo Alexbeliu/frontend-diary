@@ -255,7 +255,7 @@ nav {
     opacity: 1;
 }
 /* Телефон и узкие экраны : до 600px */
-@madia (max-width: 600px) {
+ @madia (max-width: 600px) {
     h1 {
         font-size: 22px; /* раньше было крупнее - уменьшаем */
     }
