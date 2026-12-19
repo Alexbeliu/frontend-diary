@@ -210,3 +210,8 @@ nav {
     display: flex;
     gap: 20px;
 }
+.grit-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 равные колонки*/
+    gap: 15px;
+}
