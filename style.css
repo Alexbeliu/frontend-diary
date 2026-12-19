@@ -271,3 +271,19 @@ nav {
         grid-template-columns: 1fr; /* карточка в одну колонку*/
     }
 }
+table {
+    border-collapse:collapse;
+    width: 100%;
+}
+th, td {
+    border: 1px solind #a9cce3;
+    padding: 8px 12px;
+    text-align: left;
+}
+th {
+    background-color: #2874a6;
+    color:#fff;
+}
+tr:nth-child(even) {
+    background-color: #eaf2f8; /* чередование строк - читаемее*/
+}

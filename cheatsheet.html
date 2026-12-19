@@ -182,6 +182,44 @@
                 </div>
             </div>
         </section>
+        <section>
+            <h2>JavaScript: как находить элементы</h2>
+            <p>
+                Скрипт должен сначала найти элемент на странице - и только потом 
+                вешать на него обработчик. querySelector возвращает <strong>первый</strong>
+                элемент, подходящий под селектор.
+            </p>
+            <table>
+                <tr>
+                    <th>Селектор</th>
+                    <th>Что ищет</th>
+                    <th>Пример</th>
+                </tr>
+                <tr>
+                    <td><code>'button'</code></td>
+                    <td>Первый тег button на странице</td>
+                    <td><code>document.querySelector('button')</code></td>
+                </tr>
+                <tr>
+                    <td><code>'.tooltip'</code></td>
+                    <td>Первый элемент с классом tooltip</td>
+                    <td><code>document.querySelector('.tooltip')</code></td>
+                </tr>
+                <tr>
+                    <td><code>'demo-button'</code></td>
+                    <td>Элемент с id="demo-button" (универсальный!)</td>
+                    <td><code>document.quwrySelector('#demo-button')</code></td>
+                </tr>
+            </table>
+            <h3>Важно</h3>
+            <ul>
+                <li>Решетка <code>#</code> - поиск по id, точка <code>.</code> - по классу. 
+            Без знака - по тегу.</li>
+            <li>id на странице уникален, классов может быть много - id надежнее для конкретных кнопок</li>
+            <li>Скрипт ставят в конце body: до него страница уже должна существовать, иначе querySelector вернет <code>null</code>.</li>
+            <li><code>conts</code> - для элементов (ссылка не меняется), <code>let</code> - для значений, которые растут (счетчик).</li>
+            </ul>
+        </section>
     </main>
     <footer>
         2026, дневник фронтенд-новичка
