@@ -254,3 +254,20 @@ nav {
 .tooltip:hover .tooltip-text {
     opacity: 1;
 }
+/* Телефон и узкие экраны : до 600px */
+@madia (max-width: 600px) {
+    h1 {
+        font-size: 22px; /* раньше было крупнее - уменьшаем */
+    }
+    header {
+        flex-direction: column; /* лого над меню, а не в ряд */
+        gap: 10px;
+    }
+    nav {
+        flex-direction: column; /* ссылки в столбик*/
+        align-items: center;
+    }
+    .progress-grid {
+        grid-template-columns: 1fr; /* карточка в одну колонку*/
+    }
+}
