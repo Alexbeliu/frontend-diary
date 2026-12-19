@@ -149,4 +149,55 @@ margin-bottom: 24px;
     align-items: center;
     height: 80px;
 }
-.big {padding: 24px 16px;}
+.big {
+    padding: 24px 16px;
+}
+.demo{
+    border: 2px dashed #aaa;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.box {
+    background: #ffd166;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+/* 1. Центрирование */
+.center-demo {
+    display: flex;
+    justify-content: center; /* главная ось: по горизонтали */
+    align-items: center; /* поперечная ось: по вертикали */
+    min-height: 120px;
+}
+/* 2. Перенос */
+.wrap-demo {
+    display: flex;
+    flex-wrap: wrap; /* элементы переносятся на  новую строчку */
+    gap: 10px;
+}
+/* 3. Адаптивные карточки */
+.card-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card {
+    flex: 1 1 200px; /* растут, но не уже 200px*/
+    background: #a8dadc;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+/* Шапка : лого справа, меню с права*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Меню в ряд с отступами */
+nav {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
