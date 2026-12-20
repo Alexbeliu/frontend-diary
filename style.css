@@ -304,3 +304,12 @@ tr:nth-child(even) {
     clear: both;
     margin-top: 10px;
 }
+let price = 1000;   // можно переприсвоить
+const name = "Alex";  // навсегда
+if (age >= 18) {
+    console.log("Взрослый");
+} else if (age >= 12) {
+    console.log("Подросток");
+} else {
+    console.log("Ребенок")
+}
