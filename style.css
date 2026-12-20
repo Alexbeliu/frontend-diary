@@ -287,3 +287,20 @@ th {
 tr:nth-child(even) {
     background-color: #eaf2f8; /* чередование строк - читаемее*/
 }
+
+#diary-form button {
+  display: block;
+  margin-top: 10px;
+}
+
+#demo-button {
+  margin-top: 10px;
+}
+#diary-form {
+    clear: both;
+     margin-top: 20px;
+}
+.note-row {
+    clear: both;
+    margin-top: 10px;
+}

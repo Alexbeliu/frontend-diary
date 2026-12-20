@@ -27,8 +27,16 @@
             <li>Неделя 3 - CSS</li>
         </ol>
     </section>
-      </section>
-     <section class="diary-entry">
+    
+     <table id="diary-table">
+        <thead>
+            <tr>
+                <th>Дата</th>
+                <th>Чуме научиился</th>
+                <th>Время</th>
+            </tr>
+        </thead>
+        <section class="diary-entry">
         <h2> 15  декабря - день Git и Flexbox</h2>
         <ul>
             <li><strong>Git: </strong>убрал личные заметки из репозитория (<code>git rm --cached</code> + <code>.gitignore</code>);</li>
@@ -44,7 +52,8 @@
         <ul>
             <li>Деплой на Github Pages, проект №1 сдан</li>
         </ul>
-        </section>
+    </tbody>
+     </table>
             <section>
                 <!--Секция <<Итоги>>-->
         <h2>Итоги</h2> 
@@ -53,12 +62,15 @@
      <figcaption>Первый день учебы 12.12.2026</figcaption>
      </figure>
      <p>За сегодня за 50 минут прошел материал 5 дней</p>
-        <table>
+        <table id="diary-table">
+            <thead>
             <tr>
             <th>Дата</th>
-            <th>Что прошел</th>
+            <th>Чему научился</th>
             <th>Время</th>
             </tr>
+            </thead>
+            <tbody id="diary-body">
             <tr>
                 <td>12.12.2026</td>
                 <td>Базовый HTML, дни 1-5</td>
@@ -79,32 +91,29 @@
                 <td> Flexbox, Git, Github, README</td>
                 <td>2 часа</td>
             </tr>
+            </tbody>
         </table>
           
-    <form>
-        <p>
-            <label for="date">Дата</label>
-            <input type="date" id="date" name="date">
-        </p>
-        <p>
-            <label for="text">Что прошел</label>
-            <input type="text" id="text" name="text">
-            </p>
-            <p>
-                <label for="week">Неделя</label>
-                <select id="week" name="week">
+    <form id="diary-form">
+        
+            <label>
+                Дата обучение:
+            <input type="date" id="entry-date">
+        </label>
+            <label>
+                Неделя:
+                <select id="entry-topic">
                     <option>Неделя 1 - HTML</option>
-                    <option>Неделя 2 - HTML</option>
-                    <option>Неделя 3 - CSS</option>
+                    <option>Неделя 2 - CSS</option>
+                    <option>Неделя 3 - Grid</option>
                 </select>
-            </p>
-            <p>
-                <label for="note">Заметка к дню</label>
-                <textarea id="note" name="note" rows="4" cols="40"></textarea> 
-            </p>
-      <p>
-        <button type="submit">Добавить запись</button>
-        </p>
+            </label>
+            <div class="note-row">
+            <label for="entry-note">
+                Заметки ко дню:</label>
+                <textarea id="entry-note" placeholder="Что учил сегодня"></textarea>
+            </div>
+            <button type="submit">Добавить запись</button>
     </form>
    <button type="button" id="demo-button">Нажми на меня</button>
             </section>
@@ -118,7 +127,21 @@
         <footer>
             <p> 2026, дневник фронтенд-новичка</p>
         </footer>
-        
+        <script>
+            const form = document.querySelector('#diary-form');
+            const tableBody = document.querySelector('#diary-body');
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                const date = document.querySelector('#entry-date').value;
+                const topic = document.querySelector('#entry-topic').value;
+                const note = document.querySelector('#entry-note').value;
+                const row = document.createElement('tr');
+                row.innerHTML = 
+                '<td>' + date + '</td>' + '<td>' + topic + '</td>' + '<td>' + note + '</td>';
+                tableBody.appendChild(row);
+                form.reset();             
+            });
+        </script>
         </body>
         </html>
         
